@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Training artifacts (models, checkpoints, TensorBoard, eval logs)
+# Remove this line if you want to commit trained agents.
+runs/
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
