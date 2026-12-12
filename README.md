@@ -259,4 +259,4 @@ the specific `.zip` model somewhere else in the repository.
 - Environment: Oleg Klimov / OpenAI Gym `LunarLander`
 - RL algorithm and training utilities: [Stable-Baselines3](https://stable-baselines3.readthedocs.io/)
 - Physics: [Box2D](https://box2d.org/), rendering: [pygame](https://www.pygame.org/)
-# RocketSim
+
